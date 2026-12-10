@@ -73,7 +73,7 @@ O dicionário completo, com observações sobre ausências e inconsistências, e
 .
 ├── README.md                    Documentação do projeto
 ├── adcc_historical_data.csv     Dataset original, sem alterações
-└── FINAL.ipynb                  Notebook com a análise completa
+└── MVP_ANÁLISE_DE_DADOS_E_BOAS_PRÁTICAS.ipynb Notebook com a análise completa
 ```
 
 ## 5. Como executar
