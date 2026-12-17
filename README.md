@@ -4,7 +4,7 @@ MVP da Sprint de Análise de Dados e Boas Práticas, da Pós-Graduação em Ciê
 
 **Autor:** Thiago Fragoso Gomes da Silva
 **Versão:** V1.0 (10/12/2026)
-**Notebook no Google Colab:** https://colab.research.google.com/drive/1XoU-rJiByK4Fc7inW_9Bso6ET29DP7N-
+**Notebook no Google Colab:** https://colab.research.google.com/drive/1XoU-rJiByK4Fc7inW_9Bso6ET29DP7N-?usp=sharing
 
 ---
 
